@@ -1,0 +1,19 @@
+{
+    "tests_by_mangled_function_name": {
+        "temperature_converter.x_celsius_to_fahrenheit": [
+            "tests/test_temperature_converter.py::test_float_values",
+            "tests/test_temperature_converter.py::test_celsius_to_fahrenheit_basic",
+            "tests/test_temperature_converter.py::test_invalid_input"
+        ],
+        "temperature_converter.x_fahrenheit_to_celsius": [
+            "tests/test_temperature_converter.py::test_fahrenheit_to_celsius_basic"
+        ]
+    },
+    "duration_by_test": {
+        "tests/test_temperature_converter.py::test_celsius_to_fahrenheit_basic": 0.00811830100019506,
+        "tests/test_temperature_converter.py::test_fahrenheit_to_celsius_basic": 0.0005519480000657495,
+        "tests/test_temperature_converter.py::test_float_values": 0.0009152990000984573,
+        "tests/test_temperature_converter.py::test_invalid_input": 0.0005756039997777407
+    },
+    "stats_time": 0.5403920369999999
+}

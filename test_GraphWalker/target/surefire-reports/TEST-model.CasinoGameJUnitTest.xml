@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="model.CasinoGameJUnitTest" time="0.078" tests="8" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1251"/>
+    <property name="java.class.path" value="C:\Users\Den4ik\IdeaProjects\test3\target\test-classes;C:\Users\Den4ik\IdeaProjects\test3\target\classes;C:\Users\Den4ik\.m2\repository\org\graphwalker\graphwalker-java\4.3.2\graphwalker-java-4.3.2.jar;C:\Users\Den4ik\.m2\repository\org\graphwalker\graphwalker-dsl\4.3.2\graphwalker-dsl-4.3.2.jar;C:\Users\Den4ik\.m2\repository\org\antlr\antlr4-runtime\4.9.3\antlr4-runtime-4.9.3.jar;C:\Users\Den4ik\.m2\repository\org\graphwalker\graphwalker-io\4.3.2\graphwalker-io-4.3.2.jar;C:\Users\Den4ik\.m2\repository\org\apache\xmlbeans\xmlbeans\3.1.0\xmlbeans-3.1.0.jar;C:\Users\Den4ik\.m2\repository\org\json\json\20210307\json-20210307.jar;C:\Users\Den4ik\.m2\repository\org\apache\commons\commons-lang3\3.12.0\commons-lang3-3.12.0.jar;C:\Users\Den4ik\.m2\repository\org\reflections\reflections\0.10.2\reflections-0.10.2.jar;C:\Users\Den4ik\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\Den4ik\.m2\repository\com\google\code\javaparser\javaparser\1.0.11\javaparser-1.0.11.jar;C:\Users\Den4ik\.m2\repository\commons-io\commons-io\2.11.0\commons-io-2.11.0.jar;C:\Users\Den4ik\.m2\repository\com\google\code\gson\gson\2.8.9\gson-2.8.9.jar;C:\Users\Den4ik\.m2\repository\com\sun\xml\bind\jaxb-core\2.3.0.1\jaxb-core-2.3.0.1.jar;C:\Users\Den4ik\.m2\repository\javax\xml\bind\jaxb-api\2.4.0-b180830.0359\jaxb-api-2.4.0-b180830.0359.jar;C:\Users\Den4ik\.m2\repository\javax\activation\javax.activation-api\1.2.0\javax.activation-api-1.2.0.jar;C:\Users\Den4ik\.m2\repository\com\sun\xml\bind\jaxb-impl\2.3.1\jaxb-impl-2.3.1.jar;C:\Users\Den4ik\.m2\repository\org\javassist\javassist\3.28.0-GA\javassist-3.28.0-GA.jar;C:\Users\Den4ik\.m2\repository\com\google\guava\guava\31.0.1-jre\guava-31.0.1-jre.jar;C:\Users\Den4ik\.m2\repository\com\google\guava\failureaccess\1.0.1\failureaccess-1.0.1.jar;C:\Users\Den4ik\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\Den4ik\.m2\repository\org\checkerframework\checker-qual\3.12.0\checker-qual-3.12.0.jar;C:\Users\Den4ik\.m2\repository\com\google\errorprone\error_prone_annotations\2.7.1\error_prone_annotations-2.7.1.jar;C:\Users\Den4ik\.m2\repository\com\google\j2objc\j2objc-annotations\1.3\j2objc-annotations-1.3.jar;C:\Users\Den4ik\.m2\repository\org\slf4j\slf4j-api\1.7.26\slf4j-api-1.7.26.jar;C:\Users\Den4ik\.m2\repository\org\graphwalker\graphwalker-core\4.3.2\graphwalker-core-4.3.2.jar;C:\Users\Den4ik\.m2\repository\org\graalvm\sdk\graal-sdk\21.0.0.2\graal-sdk-21.0.0.2.jar;C:\Users\Den4ik\.m2\repository\org\graalvm\js\js\21.0.0.2\js-21.0.0.2.jar;C:\Users\Den4ik\.m2\repository\org\graalvm\regex\regex\21.0.0.2\regex-21.0.0.2.jar;C:\Users\Den4ik\.m2\repository\com\ibm\icu\icu4j\67.1\icu4j-67.1.jar;C:\Users\Den4ik\.m2\repository\org\graalvm\js\js-scriptengine\21.0.0.2\js-scriptengine-21.0.0.2.jar;C:\Users\Den4ik\.m2\repository\org\graalvm\truffle\truffle-api\21.0.0.2\truffle-api-21.0.0.2.jar;C:\Users\Den4ik\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\Den4ik\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="Asia/Krasnoyarsk"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="RU"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-17.0.6.10-hotspot\bin"/>
+    <property name="sun.java.command" value="C:\Users\Den4ik\AppData\Local\Temp\surefire15747529432626163908\surefirebooter-20260116190717677_3.jar C:\Users\Den4ik\AppData\Local\Temp\surefire15747529432626163908 2026-01-16T19-07-17_435-jvmRun1 surefire-20260116190717677_1tmp surefire_0-20260116190717677_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\Den4ik\IdeaProjects\test3\target\test-classes;C:\Users\Den4ik\IdeaProjects\test3\target\classes;C:\Users\Den4ik\.m2\repository\org\graphwalker\graphwalker-java\4.3.2\graphwalker-java-4.3.2.jar;C:\Users\Den4ik\.m2\repository\org\graphwalker\graphwalker-dsl\4.3.2\graphwalker-dsl-4.3.2.jar;C:\Users\Den4ik\.m2\repository\org\antlr\antlr4-runtime\4.9.3\antlr4-runtime-4.9.3.jar;C:\Users\Den4ik\.m2\repository\org\graphwalker\graphwalker-io\4.3.2\graphwalker-io-4.3.2.jar;C:\Users\Den4ik\.m2\repository\org\apache\xmlbeans\xmlbeans\3.1.0\xmlbeans-3.1.0.jar;C:\Users\Den4ik\.m2\repository\org\json\json\20210307\json-20210307.jar;C:\Users\Den4ik\.m2\repository\org\apache\commons\commons-lang3\3.12.0\commons-lang3-3.12.0.jar;C:\Users\Den4ik\.m2\repository\org\reflections\reflections\0.10.2\reflections-0.10.2.jar;C:\Users\Den4ik\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\Den4ik\.m2\repository\com\google\code\javaparser\javaparser\1.0.11\javaparser-1.0.11.jar;C:\Users\Den4ik\.m2\repository\commons-io\commons-io\2.11.0\commons-io-2.11.0.jar;C:\Users\Den4ik\.m2\repository\com\google\code\gson\gson\2.8.9\gson-2.8.9.jar;C:\Users\Den4ik\.m2\repository\com\sun\xml\bind\jaxb-core\2.3.0.1\jaxb-core-2.3.0.1.jar;C:\Users\Den4ik\.m2\repository\javax\xml\bind\jaxb-api\2.4.0-b180830.0359\jaxb-api-2.4.0-b180830.0359.jar;C:\Users\Den4ik\.m2\repository\javax\activation\javax.activation-api\1.2.0\javax.activation-api-1.2.0.jar;C:\Users\Den4ik\.m2\repository\com\sun\xml\bind\jaxb-impl\2.3.1\jaxb-impl-2.3.1.jar;C:\Users\Den4ik\.m2\repository\org\javassist\javassist\3.28.0-GA\javassist-3.28.0-GA.jar;C:\Users\Den4ik\.m2\repository\com\google\guava\guava\31.0.1-jre\guava-31.0.1-jre.jar;C:\Users\Den4ik\.m2\repository\com\google\guava\failureaccess\1.0.1\failureaccess-1.0.1.jar;C:\Users\Den4ik\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\Den4ik\.m2\repository\org\checkerframework\checker-qual\3.12.0\checker-qual-3.12.0.jar;C:\Users\Den4ik\.m2\repository\com\google\errorprone\error_prone_annotations\2.7.1\error_prone_annotations-2.7.1.jar;C:\Users\Den4ik\.m2\repository\com\google\j2objc\j2objc-annotations\1.3\j2objc-annotations-1.3.jar;C:\Users\Den4ik\.m2\repository\org\slf4j\slf4j-api\1.7.26\slf4j-api-1.7.26.jar;C:\Users\Den4ik\.m2\repository\org\graphwalker\graphwalker-core\4.3.2\graphwalker-core-4.3.2.jar;C:\Users\Den4ik\.m2\repository\org\graalvm\sdk\graal-sdk\21.0.0.2\graal-sdk-21.0.0.2.jar;C:\Users\Den4ik\.m2\repository\org\graalvm\js\js\21.0.0.2\js-21.0.0.2.jar;C:\Users\Den4ik\.m2\repository\org\graalvm\regex\regex\21.0.0.2\regex-21.0.0.2.jar;C:\Users\Den4ik\.m2\repository\com\ibm\icu\icu4j\67.1\icu4j-67.1.jar;C:\Users\Den4ik\.m2\repository\org\graalvm\js\js-scriptengine\21.0.0.2\js-scriptengine-21.0.0.2.jar;C:\Users\Den4ik\.m2\repository\org\graalvm\truffle\truffle-api\21.0.0.2\truffle-api-21.0.0.2.jar;C:\Users\Den4ik\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\Den4ik\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\Den4ik"/>
+    <property name="user.language" value="ru"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2023-01-17"/>
+    <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-17.0.6.10-hotspot"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\Den4ik\IdeaProjects\test3"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\Den4ik\AppData\Local\Temp\surefire15747529432626163908\surefirebooter-20260116190717677_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="17.0.6+10"/>
+    <property name="user.name" value="фвьшт"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="Cp1251"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-17.0.6+10"/>
+    <property name="localRepository" value="C:\Users\Den4ik\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\Den4ik\AppData\Local\Temp\"/>
+    <property name="java.version" value="17.0.6"/>
+    <property name="user.dir" value="C:\Users\Den4ik\IdeaProjects\test3"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1251"/>
+    <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-17.0.6.10-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\anaconda3\condabin;C:\Program Files\Eclipse Adoptium\jdk-25.0.1.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Users\Den4ik\AppData\Local\Programs\Python\Python313;C:\Program Files\dotnet\;C:\Program Files\apache-maven-3.9.9\bin;C:\Program Files\OpenSSL-Win64\bin;C:\Program Files\Docker\Docker\resources\bin;C:\Users\Den4ik\AppData\Roaming\Python\Scripts;C:\Program Files\nodejs\;C:\Users\Den4ik\AppData\Local\Programs\Python\Python311\Scripts\;C:\Users\Den4ik\AppData\Local\Programs\Python\Python311\;C:\Users\Den4ik\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\Den4ik\AppData\Local\Programs\Python\Python313\;C:\anaconda3\condabin;C:\Program Files\Eclipse Adoptium\jdk-17.0.6.10-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Users\фвьшт\AppData\Local\Programs\Python\Python311;C:\Program Files\dotnet\;C:\Users\Den4ik\AppData\Local\Microsoft\WindowsApps;C:\Users\фвьшт\AppData\Local\Programs\PyCharm Community Edition 2022.3\bin;C:\Users\Den4ik\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Den4ik\.dotnet\tools;C:\Python34\Scripts;C:\Users\Den4ik\AppData\Local\Microsoft\WindowsApps;C:\Program Files\apache-maven-3.9.9\bin;C:\Program Files\OpenSSL-Win64\bin;;C:\Users\Den4ik\AppData\Local\Coursier\data\bin;C:\Users\Den4ik\AppData\Roaming\Python\Scripts;C:\Users\Den4ik\AppData\Roaming\Python\Scripts;C:\Users\Den4ik\AppData\Roaming\npm;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="17.0.6+10"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="testCasinoFlow" classname="model.CasinoGameJUnitTest" time="0.015">
+    <system-out><![CDATA[--- Настройка теста: новый экземпляр казино ---
+=== Тест 1: Полный цикл игры (выигрыш) ===
+    -> Ставка сделана: 10.0 (баланс: 90.0)
+    -> Игра запущена
+    -> Выигрыш! +20.0 (баланс: 110.0)
+Тест 1 пройден: успешная игра с выигрышем
+]]></system-out>
+  </testcase>
+  <testcase name="testInsufficientBalance" classname="model.CasinoGameJUnitTest" time="0.001">
+    <system-out><![CDATA[--- Настройка теста: новый экземпляр казино ---
+=== Тест 4: Недостаточный баланс ===
+]]></system-out>
+  </testcase>
+  <testcase name="testStartGameWithoutBet" classname="model.CasinoGameJUnitTest" time="0.001">
+    <system-out><![CDATA[--- Настройка теста: новый экземпляр казино ---
+=== Тест 5: Запуск игры без ставки ===
+]]></system-out>
+  </testcase>
+  <testcase name="testMultipleGames" classname="model.CasinoGameJUnitTest" time="0.003">
+    <system-out><![CDATA[--- Настройка теста: новый экземпляр казино ---
+=== Тест 8: Несколько игр подряд ===
+  Игра #1
+    -> Ставка сделана: 10.0 (баланс: 90.0)
+    -> Игра запущена
+    -> Выигрыш! +20.0 (баланс: 110.0)
+    -> Состояние сброшено
+  Игра #2
+    -> Ставка сделана: 10.0 (баланс: 100.0)
+    -> Игра запущена
+    -> Проигрыш (баланс: 100.0)
+    -> Состояние сброшено
+  Игра #3
+    -> Ставка сделана: 10.0 (баланс: 90.0)
+    -> Игра запущена
+    -> Выигрыш! +20.0 (баланс: 110.0)
+    -> Состояние сброшено
+Тест 8 пройден: несколько игр подряд
+]]></system-out>
+  </testcase>
+  <testcase name="testLosingGame" classname="model.CasinoGameJUnitTest" time="0.001">
+    <system-out><![CDATA[--- Настройка теста: новый экземпляр казино ---
+=== Тест 3: Игра с проигрышем ===
+    -> Ставка сделана: 10.0 (баланс: 90.0)
+    -> Игра запущена
+    -> Проигрыш (баланс: 90.0)
+Тест 3 пройден: игра с проигрышем
+]]></system-out>
+  </testcase>
+  <testcase name="testBetCancellation" classname="model.CasinoGameJUnitTest" time="0.002">
+    <system-out><![CDATA[--- Настройка теста: новый экземпляр казино ---
+=== Тест 2: Отмена ставки ===
+    -> Ставка сделана: 10.0 (баланс: 90.0)
+    -> Ставка отменена (баланс: 100.0)
+Тест 2 пройден: отмена ставки
+]]></system-out>
+  </testcase>
+  <testcase name="testModelCoverage" classname="model.CasinoGameJUnitTest" time="0.001">
+    <system-out><![CDATA[--- Настройка теста: новый экземпляр казино ---
+=== Тест 7: Проверка покрытия всех состояний ===
+    -> Ставка сделана: 10.0 (баланс: 90.0)
+    -> Ставка отменена (баланс: 100.0)
+    -> Ставка сделана: 10.0 (баланс: 90.0)
+    -> Игра запущена
+    -> Выигрыш! +20.0 (баланс: 110.0)
+Тест 7 пройден: все состояния модели проверены
+]]></system-out>
+  </testcase>
+  <testcase name="testCancelBetWithoutBet" classname="model.CasinoGameJUnitTest" time="0.001">
+    <system-out><![CDATA[--- Настройка теста: новый экземпляр казино ---
+=== Тест 6: Отмена несуществующей ставки ===
+]]></system-out>
+  </testcase>
+</testsuite>

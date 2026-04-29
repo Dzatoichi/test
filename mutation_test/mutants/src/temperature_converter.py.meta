@@ -1,0 +1,45 @@
+{
+    "exit_code_by_key": {
+        "temperature_converter.x_celsius_to_fahrenheit__mutmut_1": 1,
+        "temperature_converter.x_celsius_to_fahrenheit__mutmut_2": 1,
+        "temperature_converter.x_celsius_to_fahrenheit__mutmut_3": 1,
+        "temperature_converter.x_celsius_to_fahrenheit__mutmut_4": 1,
+        "temperature_converter.x_celsius_to_fahrenheit__mutmut_5": 1,
+        "temperature_converter.x_celsius_to_fahrenheit__mutmut_6": 1,
+        "temperature_converter.x_fahrenheit_to_celsius__mutmut_1": 1,
+        "temperature_converter.x_fahrenheit_to_celsius__mutmut_2": 1,
+        "temperature_converter.x_fahrenheit_to_celsius__mutmut_3": 1,
+        "temperature_converter.x_fahrenheit_to_celsius__mutmut_4": 1,
+        "temperature_converter.x_fahrenheit_to_celsius__mutmut_5": 1,
+        "temperature_converter.x_fahrenheit_to_celsius__mutmut_6": 1
+    },
+    "hash_by_function_name": {},
+    "durations_by_key": {
+        "temperature_converter.x_fahrenheit_to_celsius__mutmut_2": 0.458786,
+        "temperature_converter.x_fahrenheit_to_celsius__mutmut_1": 0.470038,
+        "temperature_converter.x_fahrenheit_to_celsius__mutmut_3": 0.493084,
+        "temperature_converter.x_fahrenheit_to_celsius__mutmut_4": 0.510615,
+        "temperature_converter.x_fahrenheit_to_celsius__mutmut_5": 0.523832,
+        "temperature_converter.x_fahrenheit_to_celsius__mutmut_6": 0.533813,
+        "temperature_converter.x_celsius_to_fahrenheit__mutmut_1": 0.541243,
+        "temperature_converter.x_celsius_to_fahrenheit__mutmut_2": 0.560415,
+        "temperature_converter.x_celsius_to_fahrenheit__mutmut_3": 0.568353,
+        "temperature_converter.x_celsius_to_fahrenheit__mutmut_4": 0.580914,
+        "temperature_converter.x_celsius_to_fahrenheit__mutmut_5": 0.586453,
+        "temperature_converter.x_celsius_to_fahrenheit__mutmut_6": 0.593109
+    },
+    "estimated_durations_by_key": {
+        "temperature_converter.x_fahrenheit_to_celsius__mutmut_1": 0.0005519480000657495,
+        "temperature_converter.x_fahrenheit_to_celsius__mutmut_2": 0.0005519480000657495,
+        "temperature_converter.x_fahrenheit_to_celsius__mutmut_3": 0.0005519480000657495,
+        "temperature_converter.x_fahrenheit_to_celsius__mutmut_4": 0.0005519480000657495,
+        "temperature_converter.x_fahrenheit_to_celsius__mutmut_5": 0.0005519480000657495,
+        "temperature_converter.x_fahrenheit_to_celsius__mutmut_6": 0.0005519480000657495,
+        "temperature_converter.x_celsius_to_fahrenheit__mutmut_1": 0.009609204000071259,
+        "temperature_converter.x_celsius_to_fahrenheit__mutmut_2": 0.009609204000071259,
+        "temperature_converter.x_celsius_to_fahrenheit__mutmut_3": 0.009609204000071259,
+        "temperature_converter.x_celsius_to_fahrenheit__mutmut_4": 0.009609204000071259,
+        "temperature_converter.x_celsius_to_fahrenheit__mutmut_5": 0.009609204000071259,
+        "temperature_converter.x_celsius_to_fahrenheit__mutmut_6": 0.009609204000071259
+    }
+}
